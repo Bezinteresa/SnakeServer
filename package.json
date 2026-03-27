@@ -30,7 +30,7 @@
   "dependencies": {
     "@colyseus/arena": "^0.14.24",
     "@colyseus/monitor": "^0.14.22",
-    "colyseus": "^0.14.23",
+    "colyseus": "^0.17.8",
     "cors": "^2.8.5",
     "express": "^4.16.4",
     "serve-index": "^1.8.0",
